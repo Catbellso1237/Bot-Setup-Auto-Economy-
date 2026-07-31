@@ -1,0 +1,35 @@
+{
+  "template": [
+    {
+      "category": "📢 THÔNG BÁO",
+      "channels": [
+        { "name": "thông-báo", "type": "text" },
+        { "name": "rules", "type": "text" },
+        { "name": "thông-tin-server", "type": "text" }
+      ]
+    },
+    {
+      "category": "💬 TRÒ CHUYỆN",
+      "channels": [
+        { "name": "chung", "type": "text" },
+        { "name": "spam", "type": "text" },
+        { "name": "media", "type": "text" }
+      ]
+    },
+    {
+      "category": "🔊 VOICE CHAT",
+      "channels": [
+        { "name": "Voice Chung 1", "type": "voice" },
+        { "name": "Voice Chung 2", "type": "voice" },
+        { "name": "AFK", "type": "voice" }
+      ]
+    },
+    {
+      "category": "🛠️ HỖ TRỢ",
+      "channels": [
+        { "name": "hỗ-trợ", "type": "text" },
+        { "name": "báo-lỗi", "type": "text" }
+      ]
+    }
+  ]
+}
