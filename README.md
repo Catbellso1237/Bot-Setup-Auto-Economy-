@@ -1,5 +1,5 @@
-# Discord Setup + Economy Bot (v2.0)
-
+# Chúng Tôi giới Thiệu Bot (CWC Introduce)
+### Discord Setup + Economy Bot (v2.0)
 Bot Discord 2-trong-1:
 1. **Setup Bot** — tự động tạo danh mục/kênh, tùy chỉnh tên, tạo Rules bằng Gemini AI (3 mức độ)
 2. **Economy Bot** — hệ thống tiền tệ đầy đủ: ví/ngân hàng, daily, work, rob, shop, leaderboard
